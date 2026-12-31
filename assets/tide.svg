@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 304">
+  <defs>
+    <linearGradient id="sea" x2="0" y2="1">
+      <stop stop-color="#c1ece5"/>
+      <stop offset=".44" stop-color="#d3f3ea"/>
+      <stop offset="1" stop-color="#b3e7df"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#fff8de"/>
+      <stop offset="1" stop-color="#fffbee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sail" x2="1" y2=".6">
+      <stop stop-color="#92ddcb"/>
+      <stop offset="1" stop-color="#4cae9f"/>
+    </linearGradient>
+    <path id="gull" d="M0 0q9-1 14 6 4-8 14-9-9 3-14 13Q9 2 0 0"/>
+  </defs>
+  <ellipse fill="url(#light)" cx="562" cy="113" rx="241" ry="118"/>
+  <circle fill="#fff" cx="562" cy="115" r="44"/>
+  <g fill="#c7eae4" opacity=".65">
+    <path d="M0 90Q91 31 170 74T294 94Q344 80 397 106T487 124Q533 119 573 142H0Z"/>
+    <path d="M768 142Q831 123 877 130T985 110Q1024 91 1060 99T1163 85Q1236 51 1306 88T1420 83L1600 10V142Z"/>
+  </g>
+  <g fill="#a7dbd3" opacity=".65">
+    <path d="M0 52Q69 56 130 93T269 109Q315 98 389 129L460 142H0Z"/>
+    <path d="M1078 143Q1148 128 1184 110T1261 99Q1318 103 1372 81T1458 78Q1514 91 1600 49V143Z"/>
+  </g>
+  <path fill="url(#sea)" d="M0 141h1600v163H0z"/>
+  <ellipse fill="url(#light)" cx="562" cy="141" rx="178" ry="164" opacity=".6"/>
+  <path fill="#93d1c7" d="M0 77Q40 80 96 113T203 133Q248 130 312 146H0ZM1293 146Q1327 134 1395 130T1514 105Q1558 87 1600 91V146Z"/>
+  <path fill="#fff" opacity=".22" d="M0 182Q249 207 473 185T980 190Q1353 215 1600 168V205Q1348 232 1130 213T501 211Q157 233 0 198Z"/>
+  <path fill="#84d6c8" opacity=".2" d="M0 245Q218 278 451 256T1054 259Q1406 276 1600 226V304H0Z"/>
+  <g stroke="#fff" stroke-linecap="round" fill="none">
+    <path opacity=".8" d="M0 173Q202 207 419 183T910 182M1239 199Q1451 202 1600 167M0 249Q218 284 503 251T1033 259Q1410 287 1600 229"/>
+    <path stroke-width="3" opacity=".8" d="M68 151h72m21 2h17m167 7h36m34 45h25m287-31h66m32 3h20m327-14h44m132 63h34m24 0h8M86 214h45m20-2h12m64 24h70m323 16h34m85-34h8m520 46h68m77-103h83"/>
+    <path stroke-width="4" d="M531 146h67m-81 6h52m11 0h24m-64 6h47m-85 9h76m11-1h31m-76 10h52m-37 10h28m-61 8h54m10 0h9m-41 13h34m-21 14h7"/>
+  </g>
+  <g fill="#78b7ae">
+    <use href="#gull" transform="translate(485 38) rotate(-8)"/>
+    <use href="#gull" transform="translate(528 21) scale(.73)"/>
+    <use href="#gull" transform="translate(545 55) scale(.6) rotate(11)"/>
+  </g>
+  <g transform="translate(1052 190)">
+    <path stroke="#68b4aa" stroke-width="2" d="M0-98V-9"/>
+    <path fill="#4ba395" d="M0-98q-9-5-22 0 13 0 22 7Z"/>
+    <path fill="url(#sail)" d="M-3-87Q-22-42-44-19L-3-22Z"/>
+    <path fill="#fff" d="M4-86Q36-45 37-20L4-18Z"/>
+    <path fill="#fff" d="M-51-13 48-18 31-2H-38Z"/>
+    <path fill="#388d84" d="M-47-9 43-13 31-2H-38Z"/>
+    <g fill="none" stroke-linecap="round">
+      <path stroke="#fff" stroke-width="3" d="M-68-1H55m-141 0h8M-30 6H8m18 7h25"/>
+      <path stroke="#72c8ba" stroke-width="4" opacity=".55" d="M-32 10H19m-35 7h44m-47 9H9m-22 10H1"/>
+    </g>
+  </g>
+</svg>
