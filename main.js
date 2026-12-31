@@ -1,25 +1,19 @@
 const $ = (selector, root = document) => root.querySelector(selector)
 const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector))
 
-// Detect visitor OS to tailor the production download portal CTA without hosting binaries here.
+// Match official site OS recommendation highlight while keeping all 3 cards (macOS / Windows / Android) visible.
 const agent = navigator.userAgent || navigator.userAgentData?.platform || navigator.platform || ''
-const detectedPlatform = /Android/i.test(agent)
-  ? { name: 'Android', icon: '#android', hint: 'APK 安装包 · 前往现网获取最新版' }
-  : /Windows|Win32|Win64/i.test(agent)
-    ? { name: 'Windows', icon: '#windows', hint: 'Windows 客户端 · 前往现网获取最新版' }
+const recommended = /Android/i.test(agent) ? 'Android'
+  : /Windows|Win32|Win64/i.test(agent) ? 'Windows'
     : /Mac/i.test(agent) && !/iPhone|iPad|iPod/i.test(agent) && (navigator.maxTouchPoints ?? 0) < 2
-      ? { name: 'macOS', icon: '#apple', hint: 'macOS 客户端 · 前往现网获取最新版' }
-      : null
+      ? 'macOS' : null
 
-if (detectedPlatform) {
-  const iconUse = $('#download-icon use')
-  const titleEl = $('#download-title')
-  const badgeEl = $('#download-badge')
-  const subtitleEl = $('#download-subtitle')
-  if (iconUse) iconUse.setAttribute('href', detectedPlatform.icon)
-  if (titleEl) titleEl.textContent = `下载 ${detectedPlatform.name} 版`
-  if (badgeEl) badgeEl.textContent = '推荐'
-  if (subtitleEl) subtitleEl.textContent = `${detectedPlatform.hint}（亦含其他平台）`
+for (const card of $$('.download[data-platform]')) {
+  const isRecommended = card.dataset.platform === recommended
+  card.classList.toggle('recommended', isRecommended)
+  if (isRecommended) {
+    card.setAttribute('aria-label', `推荐下载 ${card.dataset.platform} 版（前往现网下载中心）`)
+  }
 }
 
 const installCatalog = {

@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8fdfb">
-  <meta name="description" content="Puresoft Chat 官方展示与入口门户：前往现网下载 macOS / Windows / Android 客户端或打开 Web 网页版，支持 Google Antigravity、Tuanjie Cowork 与 Orca 一键安装。">
+  <meta name="description" content="Puresoft Chat 官方展示与入口门户：支持 macOS / Windows 桌面客户端、Android App 与 Web 网页版，内置 Google Antigravity、Tuanjie Cowork 与 Orca 便捷安装。">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Puresoft Chat · 官方入口与 AI 工作台插件">
-  <meta property="og:description" content="和朋友自在聊天，在 AI 工作台里也能随时接着聊。客户端下载与网页版直连现网，内置 Antigravity / Cowork / Orca 便捷安装。">
+  <meta property="og:title" content="Puresoft Chat · 全平台入口与 AI 工作台便捷安装">
+  <meta property="og:description" content="支持 macOS、Windows 桌面端、Android App 与 Web 网页版，内置 Antigravity / Cowork / Orca 一键安装入口。">
   <meta property="og:url" content="https://puresoft-org.github.io/">
   <link rel="canonical" href="https://puresoft-org.github.io/">
-  <title>Puresoft Chat · 官方入口与 AI 工作台便捷安装</title>
+  <title>Puresoft Chat · 全平台入口与 AI 工作台便捷安装</title>
   <link rel="icon" type="image/svg+xml" href="./assets/mark.svg">
   <link rel="stylesheet" href="./style.css">
   <script type="module" src="./main.js"></script>
@@ -27,12 +27,15 @@
       <path stroke="currentColor" stroke-width="1.5" stroke-linecap="round" d="m5 4 2.3 4m11.7-4-2.3 4"/>
       <path fill-rule="evenodd" d="M.5 18.5a11.5 11.5 0 0 1 23 0ZM6 13.2a1.1 1.1 0 1 0 2.2 0 1.1 1.1 0 1 0-2.2 0Zm9.8 0a1.1 1.1 0 1 0 2.2 0 1.1 1.1 0 1 0-2.2 0Z"/>
     </symbol>
-    <symbol id="download-box" viewBox="0 0 24 24">
-      <path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/>
+    <symbol id="download-arrow" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/>
     </symbol>
     <symbol id="globe" viewBox="0 0 24 24">
-      <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/>
-      <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M3.6 9h16.8M3.6 15h16.8M12 3a13.5 13.5 0 0 1 0 18M12 3a13.5 13.5 0 0 0 0 18"/>
+      <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.75"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" d="M3.6 9h16.8M3.6 15h16.8M12 3a13.5 13.5 0 0 1 0 18M12 3a13.5 13.5 0 0 0 0 18"/>
+    </symbol>
+    <symbol id="arrow-right" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-5-5 5 5-5 5"/>
     </symbol>
     <symbol id="arrow-up-right" viewBox="0 0 24 24">
       <path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M9 7h8v8"/>
@@ -74,42 +77,47 @@
       <h1>Puresoft Chat</h1>
       <p class="tagline">和朋友自在聊天，换台设备或切回 AI 工作台也能接着聊。</p>
 
-      <div class="portal-entries" aria-label="客户端下载与网页版入口">
-        <a id="download-portal" class="portal-card recommended" href="https://kr.puresoft.dpdns.org/chat/" rel="noopener">
-          <span class="portal-icon-wrap">
-            <svg id="download-icon" class="portal-icon" aria-hidden="true"><use href="#download-box"/></svg>
+      <div id="downloads" class="downloads" aria-label="客户端下载入口（导流至现网下载中心）">
+        <a class="download" data-platform="macOS" href="https://kr.puresoft.dpdns.org/chat/" rel="noopener" aria-label="前往现网下载 macOS 桌面客户端">
+          <svg class="platform" aria-hidden="true"><use href="#apple"/></svg>
+          <span class="download-copy">
+            <strong>macOS</strong>
+            <small>DMG · 桌面客户端</small>
           </span>
-          <span class="portal-copy">
-            <strong>
-              <span id="download-title">前往下载客户端</span>
-              <em id="download-badge" class="badge">现网分发</em>
-            </strong>
-            <small id="download-subtitle">macOS · Windows · Android 官方安装包与历史版本</small>
-          </span>
-          <svg class="portal-arrow" aria-hidden="true"><use href="#arrow-up-right"/></svg>
+          <svg class="download-arrow" aria-hidden="true"><use href="#download-arrow"/></svg>
         </a>
 
-        <a class="portal-card" href="https://kr.puresoft.dpdns.org/chat/app/" rel="noopener">
-          <span class="portal-icon-wrap">
-            <svg class="portal-icon" aria-hidden="true"><use href="#globe"/></svg>
+        <a class="download" data-platform="Windows" href="https://kr.puresoft.dpdns.org/chat/" rel="noopener" aria-label="前往现网下载 Windows 桌面客户端">
+          <svg class="platform" aria-hidden="true"><use href="#windows"/></svg>
+          <span class="download-copy">
+            <strong>Windows</strong>
+            <small>ZIP · 桌面客户端</small>
           </span>
-          <span class="portal-copy">
-            <strong>打开 Web 网页版</strong>
-            <small>免安装 · 浏览器直连现网立即开聊</small>
+          <svg class="download-arrow" aria-hidden="true"><use href="#download-arrow"/></svg>
+        </a>
+
+        <a class="download" data-platform="Android" href="https://kr.puresoft.dpdns.org/chat/" rel="noopener" aria-label="前往现网下载 Android 手机客户端">
+          <svg class="platform" aria-hidden="true"><use href="#android"/></svg>
+          <span class="download-copy">
+            <strong>Android</strong>
+            <small>APK · 移动端 App</small>
           </span>
-          <svg class="portal-arrow" aria-hidden="true"><use href="#arrow-up-right"/></svg>
+          <svg class="download-arrow" aria-hidden="true"><use href="#download-arrow"/></svg>
         </a>
       </div>
 
-      <div class="quick-links">
-        <a class="pill-link" href="https://kr.puresoft.dpdns.org/chat/" rel="noopener">
-          <svg class="mini-os" aria-hidden="true"><use href="#apple"/></svg>
-          <svg class="mini-os" aria-hidden="true"><use href="#windows"/></svg>
-          <svg class="mini-os" aria-hidden="true"><use href="#android"/></svg>
-          <span>Puresoft Chat · 下载与更新日志</span>
+      <div class="web-entry" aria-label="网页版与版本中心入口">
+        <a class="web-link web-link-primary" href="https://kr.puresoft.dpdns.org/chat/app/" rel="noopener">
+          <svg class="web-icon" aria-hidden="true"><use href="#globe"/></svg>
+          <span>打开网页版</span>
+          <svg class="web-arrow" aria-hidden="true"><use href="#arrow-right"/></svg>
         </a>
-        <a class="pill-link" href="https://github.com/puresoft-org" rel="noopener">
-          <svg class="mini-os" aria-hidden="true"><use href="#github"/></svg>
+        <a class="web-link" href="https://kr.puresoft.dpdns.org/chat/" rel="noopener">
+          <span>全部版本与更新日志</span>
+          <svg class="web-arrow" aria-hidden="true"><use href="#arrow-up-right"/></svg>
+        </a>
+        <a class="web-link" href="https://github.com/puresoft-org" rel="noopener">
+          <svg class="web-icon github-icon" aria-hidden="true"><use href="#github"/></svg>
           <span>GitHub · puresoft-org</span>
         </a>
       </div>
@@ -275,8 +283,8 @@
         <div class="step-item">
           <span class="step-num">01</span>
           <div>
-            <strong>登录现网账号</strong>
-            <p>前往 <a href="https://kr.puresoft.dpdns.org/chat/" rel="noopener">Puresoft Chat · 下载</a> 获取客户端，或打开 <a href="https://kr.puresoft.dpdns.org/chat/app/" rel="noopener">Web 网页版</a>。</p>
+            <strong>获取客户端或网页版</strong>
+            <p>支持 <a href="https://kr.puresoft.dpdns.org/chat/" rel="noopener">macOS / Windows 桌面端、Android App</a> 与免安装 <a href="https://kr.puresoft.dpdns.org/chat/app/" rel="noopener">Web 网页版</a>。</p>
           </div>
         </div>
         <div class="step-item">
@@ -299,7 +307,7 @@
     <footer class="site-footer">
       <span>Puresoft Chat · <a href="https://github.com/puresoft-org" rel="noopener">puresoft-org</a></span>
       <span class="dot" aria-hidden="true">·</span>
-      <a href="https://kr.puresoft.dpdns.org/chat/" rel="noopener">客户端安装包分发</a>
+      <a href="https://kr.puresoft.dpdns.org/chat/" rel="noopener">macOS / Windows / Android 下载中心</a>
       <span class="dot" aria-hidden="true">·</span>
       <a href="https://kr.puresoft.dpdns.org/chat/app/" rel="noopener">Web 网页版</a>
     </footer>
