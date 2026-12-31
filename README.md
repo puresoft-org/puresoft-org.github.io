@@ -4,9 +4,11 @@ Puresoft Chat 官方展示与 AI 工作台便捷安装门户（GitHub Pages）�
 
 > 本仓库仅提供轻量静态展示与 AI 工作台插件快捷安装入口；客户端安装包分发与 Web 聊天应用均直接导流回现网服务。
 
-## 现网入口
+## 全平台现网入口
 
-- **客户端下载与版本日志（macOS / Windows / Android）**：[https://kr.puresoft.dpdns.org/chat/](https://kr.puresoft.dpdns.org/chat/)
+- **macOS 桌面客户端（DMG）**：[https://kr.puresoft.dpdns.org/chat/](https://kr.puresoft.dpdns.org/chat/)
+- **Windows 桌面客户端（ZIP）**：[https://kr.puresoft.dpdns.org/chat/](https://kr.puresoft.dpdns.org/chat/)
+- **Android 移动端 App（APK）**：[https://kr.puresoft.dpdns.org/chat/](https://kr.puresoft.dpdns.org/chat/)
 - **Web 网页版直连**：[https://kr.puresoft.dpdns.org/chat/app/](https://kr.puresoft.dpdns.org/chat/app/)
 
 ## AI 工作台一行安装
